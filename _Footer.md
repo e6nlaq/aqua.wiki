@@ -1,0 +1,1 @@
+<p align=center>(C) 2023 e6nlaq. Available under MIT License</p>
