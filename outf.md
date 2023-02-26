@@ -18,3 +18,9 @@ outf [Output: Any]
 ### Using
 None
 
+### Return value
+```
+undefined
+```
+
+
