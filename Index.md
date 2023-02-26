@@ -15,4 +15,4 @@ Please feel free to browse.
 
 ### O
 
-- [outf](https://github.com/e6nlaq/aqua/wiki/outf)
+- [`outf`](https://github.com/e6nlaq/aqua/wiki/outf)
