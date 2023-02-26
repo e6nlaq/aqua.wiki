@@ -15,4 +15,5 @@ Please feel free to browse.
 
 ### O
 
+- [`out`](https://github.com/e6nlaq/aqua/wiki/out)
 - [`outf`](https://github.com/e6nlaq/aqua/wiki/outf)
