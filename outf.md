@@ -19,8 +19,10 @@ outf [Output: Any]
 None
 
 ### Return value
-```
-undefined
-```
+None
 
-
+### Example
+```ruby
+# -> Hello, world!
+outf "Hello, world!"
+```
