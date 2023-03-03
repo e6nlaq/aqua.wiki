@@ -17,6 +17,11 @@ out [Output: Any]
 None
 
 ### Return value
-```
-undefined
+None
+
+### Example
+```ruby
+# -> Hello, Aqua!
+out "Hello, Aqua"
+out "!"
 ```
