@@ -12,8 +12,9 @@ Please feel free to browse.
 ### A
 - [Aqua Binary](https://github.com/e6nlaq/aqua/wiki/Aqua-Binary)
 
+### F
+- [`fibz`](https://github.com/e6nlaq/aqua/wiki/fibz)
 
 ### O
-
 - [`out`](https://github.com/e6nlaq/aqua/wiki/out)
 - [`outf`](https://github.com/e6nlaq/aqua/wiki/outf)
