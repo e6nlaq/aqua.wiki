@@ -19,7 +19,7 @@ fibz [N: Integer]
 None
 
 ### Return value
-None
+`String`
 
 ### Example
 ```ruby
