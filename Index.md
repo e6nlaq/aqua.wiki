@@ -18,3 +18,9 @@ Please feel free to browse.
 ### O
 - [`out`](https://github.com/e6nlaq/aqua/wiki/out)
 - [`outf`](https://github.com/e6nlaq/aqua/wiki/outf)
+
+### S
+- [`sh`](https://github.com/e6nlaq/aqua/wiki/sh)
+
+### T
+- [`throw`](https://github.com/e6nlaq/aqua/wiki/throw)
