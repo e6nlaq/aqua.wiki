@@ -17,6 +17,7 @@ Please feel free to browse.
 
 ### L
 - [`len`](https://github.com/e6nlaq/aqua/wiki/len)
+- [`ln`](https://github.com/e6nlaq/aqua/wiki/ln)
 
 ### O
 - [`out`](https://github.com/e6nlaq/aqua/wiki/out)
