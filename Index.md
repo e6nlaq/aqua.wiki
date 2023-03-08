@@ -15,6 +15,9 @@ Please feel free to browse.
 ### F
 - [`fibz`](https://github.com/e6nlaq/aqua/wiki/fibz)
 
+### L
+- [`len`](https://github.com/e6nlaq/aqua/wiki/len)
+
 ### O
 - [`out`](https://github.com/e6nlaq/aqua/wiki/out)
 - [`outf`](https://github.com/e6nlaq/aqua/wiki/outf)
