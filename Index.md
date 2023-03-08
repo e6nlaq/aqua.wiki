@@ -24,6 +24,7 @@ Please feel free to browse.
 - [`ln`](https://github.com/e6nlaq/aqua/wiki/ln)
 
 ### O
+- [`ord`](https://github.com/e6nlaq/aqua/wiki/ord)
 - [`out`](https://github.com/e6nlaq/aqua/wiki/out)
 - [`outf`](https://github.com/e6nlaq/aqua/wiki/outf)
 
