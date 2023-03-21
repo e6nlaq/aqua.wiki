@@ -22,6 +22,9 @@ sh [S: String]
 ### Return value
 None
 
+### Version
+v1.4.0 Preview 1
+
 ### Example
 ```ruby
 
