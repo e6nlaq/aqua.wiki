@@ -21,6 +21,9 @@ None
 ### Return value
 None
 
+### Version
+v1.0.0
+
 ### Example
 ```ruby
 
