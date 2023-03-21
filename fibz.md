@@ -21,6 +21,9 @@ None
 ### Return value
 `String`
 
+### Version
+v1.4.0 Preview 2
+
 ### Example
 ```ruby
 # -> Fizz
