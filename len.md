@@ -19,6 +19,9 @@ None
 ### Return value
 `Integer`
 
+### Version
+v1.5.0 Preview 2
+
 ### Example
 ```ruby
 
