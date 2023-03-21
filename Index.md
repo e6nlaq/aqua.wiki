@@ -12,6 +12,9 @@ Please feel free to browse.
 ### A
 - [Aqua Binary](https://github.com/e6nlaq/aqua/wiki/Aqua-Binary)
 
+### C
+- [`comment`(`#`)](https://github.com/e6nlaq/aqua/wiki/comment(%23))
+
 ### E
 - [`exit`](https://github.com/e6nlaq/aqua/wiki/exit)
 
