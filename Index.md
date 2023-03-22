@@ -22,6 +22,9 @@ Please feel free to browse.
 - [`fibz`](https://github.com/e6nlaq/aqua/wiki/fibz)
 - [`flush`](https://github.com/e6nlaq/aqua/wiki/flush)
 
+### I
+- [`in`](https://github.com/e6nlaq/aqua/wiki/in)
+
 ### L
 - [`len`](https://github.com/e6nlaq/aqua/wiki/len)
 - [`ln`](https://github.com/e6nlaq/aqua/wiki/ln)
