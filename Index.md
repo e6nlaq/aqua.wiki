@@ -29,6 +29,9 @@ Please feel free to browse.
 - [`len`](https://github.com/e6nlaq/aqua/wiki/len)
 - [`ln`](https://github.com/e6nlaq/aqua/wiki/ln)
 
+### M
+- [Math operators](https://github.com/e6nlaq/aqua/wiki/Math-operators)
+
 ### O
 - [`ord`](https://github.com/e6nlaq/aqua/wiki/ord)
 - [`out`](https://github.com/e6nlaq/aqua/wiki/out)
