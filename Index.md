@@ -13,6 +13,7 @@ Please feel free to browse.
 - [Aqua Binary](https://github.com/e6nlaq/aqua/wiki/Aqua-Binary)
 
 ### C
+- [`chr`](https://github.com/e6nlaq/aqua/wiki/chr)
 - [`comment`(`#`)](https://github.com/e6nlaq/aqua/wiki/comment(%23))
 
 ### E
