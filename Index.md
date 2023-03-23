@@ -17,6 +17,7 @@ Please feel free to browse.
 - [`comment`(`#`)](https://github.com/e6nlaq/aqua/wiki/comment(%23))
 
 ### E
+- [`end`](https://github.com/e6nlaq/aqua/wiki/end)
 - [`exit`](https://github.com/e6nlaq/aqua/wiki/exit)
 
 ### F
