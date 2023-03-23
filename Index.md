@@ -29,6 +29,7 @@ Please feel free to browse.
 
 ### I
 - [`in`](https://github.com/e6nlaq/aqua/wiki/in)
+- [`is_prime`](https://github.com/e6nlaq/aqua/wiki/is_prime)
 
 ### L
 - [`len`](https://github.com/e6nlaq/aqua/wiki/len)
