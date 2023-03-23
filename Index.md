@@ -26,6 +26,7 @@ Please feel free to browse.
 
 ### G
 - [`getline`](https://github.com/e6nlaq/aqua/wiki/getline)
+- [`goto`](https://github.com/e6nlaq/aqua/wiki/goto)
 
 ### I
 - [`in`](https://github.com/e6nlaq/aqua/wiki/in)
