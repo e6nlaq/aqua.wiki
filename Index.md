@@ -6,6 +6,7 @@ Here is a list of articles in the Aqua Reference, organized by acronym.
 
 Please feel free to browse.
 
+Those with `🛠️` are related to Aqua Tools.
 
 ***
 
@@ -15,6 +16,9 @@ Please feel free to browse.
 ### C
 - [`chr`](https://github.com/e6nlaq/aqua/wiki/chr)
 - [`comment`(`#`)](https://github.com/e6nlaq/aqua/wiki/comment(%23))
+
+### D
+- [`download`🛠️](https://github.com/e6nlaq/aqua/wiki/download)
 
 ### E
 - [`end`](https://github.com/e6nlaq/aqua/wiki/end)
