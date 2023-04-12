@@ -15,9 +15,6 @@ Also, `comment` can be substituted for `#`, and the official recommendation is t
 comment [Memo... : Any]
 ```
 
-### Exception
-None
-
 ### Using
 None
 
