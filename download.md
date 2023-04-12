@@ -11,9 +11,6 @@ Download files from the Internet.
 download [URL: String] [Path: String]
 ```
 
-### Exception
-`21. No access rights` `36. Requires Aqua Tools to run.` `37. In JavaScript, you can use "http://... " is not supported.` `38. Spaces are not allowed at the end of file or folder names.`
-
 ### Using
 - tools
 - network
