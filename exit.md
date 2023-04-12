@@ -12,9 +12,6 @@ The default exit code is `0`, but can be changed.
 exit [N = 0: Integer]
 ```
 
-### Exception
-None
-
 ### Using
 None
 
