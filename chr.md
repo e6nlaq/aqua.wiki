@@ -13,9 +13,6 @@ Note that it is not Unicode.
 chr [ASCII Code: Integer]
 ```
 
-### Exception
-`10. Non-existent variable`
-
 ### Using
 None
 
