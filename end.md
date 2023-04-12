@@ -13,9 +13,6 @@ In other languages, it is equivalent to `}`.
 end [Word: Statement]
 ```
 
-### Exception
-abridgement
-
 ### Using
 None
 
