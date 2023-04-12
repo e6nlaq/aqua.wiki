@@ -1,5 +1,11 @@
 
-# in
+# ~~in~~
+
+> **WARNING⚠️**
+>
+> This function is deprecated in v1.6.0 and left for compatibility.
+>
+> Please use [`cin`](https://github.com/e6nlaq/aqua/wiki/cin/) instead.
 
 ### Description
 `in` is a function that manages standard input.
