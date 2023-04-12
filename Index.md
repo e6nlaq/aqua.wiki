@@ -33,7 +33,7 @@ Those with `🛠️` are related to Aqua Tools.
 - [`goto`](https://github.com/e6nlaq/aqua/wiki/goto)
 
 ### I
-- [`in`](https://github.com/e6nlaq/aqua/wiki/in)
+- ~~[`in`](https://github.com/e6nlaq/aqua/wiki/in)~~
 - [`is_prime`](https://github.com/e6nlaq/aqua/wiki/is_prime)
 
 ### L
