@@ -12,9 +12,6 @@ Returns `Fizz` if divisible by 3, `Buzz` if divisible by 5, `FizzBuzz` if divisi
 fibz [N: Integer]
 ```
 
-### Exception
-`20 Strings are invalid for this function.`
-
 ### Using
 None
 
