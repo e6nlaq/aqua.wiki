@@ -3,7 +3,7 @@
 
 Aqua binaries are located in the bin folder and are available in 32-bit and 64-bit versions.
 
-The compiler is MSVC(cl.exe) for Windows 32bit and g++ for the rest.
+The compiler is MSVC(cl.exe) for Windows and g++ for Ubuntu.
 
 There are two Aqua binaries: `aqua` and `aqua.exe`.
 
