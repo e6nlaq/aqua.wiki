@@ -10,9 +10,6 @@
 out [Output: Any]
 ```
 
-### Exception
-2 Invalid argument.
-
 ### Using
 None
 
