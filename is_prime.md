@@ -13,9 +13,6 @@ In addition, a fast algorithm is used to make the decision, so the decision can 
 is_prime [N: Integer]
 ```
 
-### Exception
-`10. Non-existent variable`
-
 ### Using
 None
 
