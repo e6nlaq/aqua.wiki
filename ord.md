@@ -12,9 +12,6 @@ Therefore, the number of characters must be 1.
 ord [C: Char]
 ```
 
-### Exception
-`2 Invalid argument.`  `10 Non-existent variable` `27 Variables of invalid type` `28 The length of the string must be 1.`
-
 ### Using
 None
 
