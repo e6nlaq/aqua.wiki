@@ -18,9 +18,6 @@ Assigns the value of the input, separated by spaces, to the argument variable.
 in [A: Variant]
 ```
 
-### Exception
-`10. Non-existent variable`
-
 ### Using
 None
 
