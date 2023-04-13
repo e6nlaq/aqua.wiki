@@ -16,9 +16,6 @@ goto [Line: File Line]
 goto [Label: Label]
 ```
 
-### Exception
-`17. goto must be greater than or equal to 1` `24. nonexistent label`
-
 ### Using
 None
 
