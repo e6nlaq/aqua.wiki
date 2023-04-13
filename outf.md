@@ -12,9 +12,6 @@ Output a newline at the end.
 outf [Output: Any]
 ```
 
-### Exception
-2 Invalid argument.
-
 ### Using
 None
 
