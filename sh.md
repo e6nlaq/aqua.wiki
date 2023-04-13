@@ -12,10 +12,6 @@ Therefore, operation depends on the environment.
 sh [S: String]
 ```
 
-### Exception
-`2 Invalid argument.`
-`21 No access rights`
-
 ### Using
 `sh` or `shell`
 
