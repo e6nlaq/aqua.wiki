@@ -10,9 +10,6 @@
 flush
 ```
 
-### Exception
-None
-
 ### Using
 None
 
