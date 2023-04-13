@@ -10,9 +10,6 @@
 len [S: String]
 ```
 
-### Exception
-`10 Non-existent variable` `27 Variables of invalid type` `29 Numerical values are invalid.`
-
 ### Using
 None
 
