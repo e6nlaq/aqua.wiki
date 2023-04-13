@@ -13,9 +13,6 @@ They represent addition, subtraction, multiplication, division, and remainder, r
 (+,-,*,/,%) [Arg1: Num] [Arg2: Num]
 ```
 
-### Exception
-`11. Division by zero is not allowed` `20. Strings are invalid for this function.`
-
 ### Using
 None
 
