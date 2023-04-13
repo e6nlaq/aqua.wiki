@@ -11,9 +11,6 @@
 getline
 ```
 
-### Exception
-`11. Division by zero is not allowed` `20. Strings are invalid for this function.`
-
 ### Using
 None
 
