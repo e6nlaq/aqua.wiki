@@ -10,9 +10,6 @@
 throw [errorcode = 4: Intenger]
 ```
 
-### Exception
-`5 Invalid error code`
-
 ### Using
 None
 
