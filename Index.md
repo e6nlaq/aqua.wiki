@@ -15,6 +15,7 @@ Those with `🛠️` are related to Aqua Tools.
 
 ### C
 - [`chr`](https://github.com/e6nlaq/aqua/wiki/chr)
+- [`cin`](https://github.com/e6nlaq/aqua/wiki/cin)
 - [`comment`(`#`)](https://github.com/e6nlaq/aqua/wiki/comment(%23))
 
 ### D
